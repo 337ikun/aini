@@ -1,0 +1,249 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html;charset=GB2312"/>
+<meta http-equiv="Content-Language" content="utf-8" />
+<meta content="all" name="robots" />
+<title>滚动--经济・科技--人民网</title>
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<meta name="filetype" content="1" />
+<meta name="publishedtype" content="1" />
+<meta name="pagetype" content="2" />
+<meta name="catalogs" content="70846" />
+<!-- style -->
+<link rel="stylesheet"  href="http://www.people.com.cn/img/MAIN/2016/11/116906/page.css" type="text/css" media="all"  />
+<link rel="stylesheet"  href="http://www.people.com.cn/img/MAIN/2016/11/116906/page_two.css" type="text/css" media="all"  />
+<link rel="stylesheet"  href="http://www.people.com.cn/img/MAIN/2016/11/116906/page_ej.css" type="text/css" media="all"  />
+<style>
+.pd_nav {background:#e60012}
+.qiehuan1 i.one {
+    background: #0073de;
+}
+</style>
+<script type="text/javascript" src='http://tools.people.com.cn/libs/jquery/1.7.1/jquery-1.7.1.min.js'></script>
+<script type="text/javascript" src='http://www.people.com.cn/img/2016people/jslibs/peopleindex.min.js' charset='utf-8'></script>
+
+<script type="text/javascript" src="http://www.people.com.cn/img/MAIN/2016/11/116906/js/jcarousellite.js"></script>
+<script type="text/javascript" src="http://www.people.com.cn/img/MAIN/2016/11/116906/js/main.js"></script>
+<script type="text/javascript" src='http://www.people.com.cn/img/2016wb/main.js' charset='utf-8'></script>
+<script type="text/javascript" src="http://www.people.com.cn/css/search.js"></script>
+</head>
+<body>
+<!--top-->
+<div class="top_nav clearfix">
+   <div class="w1000 white pos_re_login">
+      <div class="fl" id="rwb_nav"><style type="text/css">
+.top_nav div a{ padding:0 6px 0 6px;}
+</style>
+<a href="http://www.people.com.cn/" target="_blank">网站首页</a><a href="http://cpc.people.com.cn/" target="_blank">党网・时政</a><a href="http://finance.people.com.cn/" target="_blank">经济・科技</a><a href="http://society.people.com.cn/" target="_blank">社会・法治</a><a href="http://ent.people.com.cn/" target="_blank">文旅・体育</a><a href="http://health.people.com.cn/" target="_blank">健康・生活</a><a href="http://opinion.people.com.cn/" target="_blank">观点</a><a href="http://fangtan.people.com.cn/" target="_blank">访谈</a><a href="http://world.people.com.cn/" target="_blank">国际</a><a href="http://military.people.com.cn/" target="_blank">军事</a><a href="http://hm.people.com.cn/" target="_blank">港澳</a><a href="http://tw.people.com.cn/" target="_blank">台湾</a><a href="http://v.people.cn/" target="_blank">视频</a><a href="http://pic.people.com.cn/" target="_blank">图片</a><a href="http://edu.people.com.cn/" target="_blank">教育</a></div>
+      <div class="fr">
+      	<div id="txz_dlq"><a id="login_button">登录</a><a href="http://sso.people.com.cn/u/reg?appCode=ENw9NE44" target="_blank">注册</a></div>
+        <div id="txz_dlh" style="display:none;"><span id="loginMsg"></span> <a id="logout" target="_self">退出</a></div>
+      </div>
+      <div class="p_login" id="p_login">
+            <div id="txz_dlq">
+            <p>登录人民网通行证 &nbsp;&nbsp;&nbsp;<a href="http://sso.people.com.cn/u/reg?appCode=ENw9NE44" class="red">立即注册</a></p>
+            <form name="loginForm" data-sso="loginForm" onssologin="loginSuccess()" onssoerror="alert(msg)">
+            <p><input type="text" value="请输入用户名" onFocus="this.value='';this.style.color='#000';" onBlur="if(!value){value=defaultValue;this.style.color='#d0d0d0';}" name="username" data-suggest="off" /></p>
+            <p><input type="password" value="" name="password"  /></p><span style="display:none;"><input type="checkbox" name="remember" checked="checked" value="1"/><label for="rememberMe">记住登录状态</label></span>
+            <p><a href="http://sso.people.com.cn/u/findpwd/user">忘记密码？</a></p>
+            <p class="tc"><input type="submit" name="" value="登录" class="people_button_sub"></p>
+            </form>
+            </div>
+        </div>
+   </div>
+</div>
+<script type="text/javascript" src="http://www.people.com.cn/img/MAIN/2016/11/116906/js/main_login.js" charset='utf-8'></script>
+<!--top end-->
+<!--通栏广告-->
+<!--pd_logo-->
+<div class="w1000 clear logo_line mt15 o_h">
+    <div class="fl"><a href="http://www.people.com.cn" target="_blank"><img src="http://www.people.com.cn/img/MAIN/2016/11/116906/images/logo_rmw.png" width="120" height="46" alt="人民网" /></a><span>经济・科技</span></div>  
+  <div class="fr">
+    <form action="http://search.people.cn/getNewsResult" name="searchForm" method="get" target="_blank">
+<input type="hidden" name="channel" value="finance" />
+    <input type="image" src="http://www.people.com.cn/img/MAIN/2016/11/116906/images/icon2.gif" />
+    <input type="text" name="keyword" Id="keyword" value="新闻检索"  onblur="if(this.value=='') this.value='新闻检索';this.style.color='#ccc';" onfocus="if(this.value=='新闻检索') this.value='';this.style.color='#000';" class="jianso_t"/>
+	</form> 
+	</div>
+</div>
+<!--导航-->
+<div class="pd_nav w1000 white mt15"><a href="http://finance.people.com.cn/GB/414330/index.html" target="_blank">原创</a>
+<a href="http://finance.people.com.cn/GB/70846/index.html" target="_blank">滚动新闻</a>
+<a href="/GB/441702/index.html" target="_blank">人民观察</a>
+<a href="http://finance.people.com.cn/GB/437005/index.html" target="_blank">财米油盐</a>
+<a href="http://finance.people.com.cn/GB/441546/443837/index.html" target="_blank">数读中国</a>
+<a href="http://finance.people.com.cn/GB/8215/447389/index.html" target="_blank">人民会客厅</a>
+<a href="http://finance.people.com.cn/GB/8215/441842/441919/index.html" target="_blank">对话企业家</a>
+<a href="https://weiquan.people.com.cn/#/" target="_blank">人民投诉</a>
+<a href="http://finance.people.com.cn/GB/8215/441842/445134/index.html" target="_blank">数造新实体</a>
+<a href="http://828.people.com.cn/" target="_blank">828平台</a></div>
+
+<!--即时新闻 检索-->
+<div class="jsnew_line w1000 mt20">
+  <div class="fl">
+<span class="white">即时新闻</span><div class="gray"><marquee direction="left" scrollamount="3" width="890" height="34" onmousemove="stop()" onmouseout="start()"><a href='/n1/2024/1018/c1004-40342548.html' target="_blank">新央企来了 中国资源循环集团有限公司成立</a>
+<a href='/n1/2024/1018/c1004-40342538.html' target="_blank">五部门规范电动自行车以旧换新工作</a>
+<a href='/n1/2024/1018/c1004-40342531.html' target="_blank">好品中国丨“东海鱼仓”，孕育“海鲜顶流”</a>
+<a href='/n1/2024/1018/c1004-40342524.html' target="_blank">我国科研人员发现乳腺癌保乳术判定癌症边界新方法</a>
+<a href='/n1/2024/1018/c1004-40342518.html' target="_blank">金融监管总局：加快畅通资金循环 支持经济回升向好</a>
+<a href='/n1/2024/1018/c1004-40342505.html' target="_blank">2024中国互联网企业综合实力报告发布 呈现八大特点</a>
+<a href='/n1/2024/1018/c1004-40342504.html' target="_blank">第四届汽车质量技术大会在广西柳州举行</a>
+<a href='/n1/2024/1018/c1004-40342496.html' target="_blank">市场监管总局：婴配乳粉拟鼓励生乳直接加工</a>
+<a href='/n1/2024/1018/c1004-40342483.html' target="_blank">我国科学家研发出高效钙钛矿-有机叠层太阳能电池</a>
+<a href='/n1/2024/1018/c1004-40342479.html' target="_blank">《只此青绿》今晚相见 人民网“百日直播行动”第四场来了！</a>
+
+</marquee></div>
+</div>
+</div>
+<!--二级列表-->
+<div class=" w1000 ej_content mt30">
+  <div class="fl w655">
+     <div class="lujing"><a href="http://www.people.com.cn/">人民网</a> &gt;&gt; <a href="http://finance.people.com.cn/">经济・科技</a></div>
+     <div class="ej_list_box clear">
+       <ul class="list_16 mt10"><li><a href='/n1/2024/1018/c1004-40341946.html' target=_blank>全国汽车报废更新补贴单日申请突破2万份</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341943.html' target=_blank>中央气象台发布大风黄色预警</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341936.html' target=_blank>五部门组合拳出招，房地产市场影响几何？</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341928.html' target=_blank>上海跨国公司地区总部达998家</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341925.html' target=_blank>万商云集活力涌！“中国第一展”多项指标创新高</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341848.html' target=_blank>加强农村寄递物流体系建设 实现城乡共同富裕</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341847.html' target=_blank>转型升级再加速 制造业高质量发展正当时</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341721.html' target=_blank>数字消费带动新消费热点（大数据观察）</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341722.html' target=_blank>推动重点地区做好科技金融服务</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341709.html' target=_blank>推动房地产市场止跌回稳（权威发布）</a> <em>2024-10-18</em></li>
+</ul>
+       <div class="line1"></div>
+       <ul class=" list_16 mt10"><li><a href='/n1/2024/1018/c1004-40341692.html' target=_blank>秋粮收获约七成（新数据 新看点）</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341682.html' target=_blank>上海跨国公司地区总部达998家</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341681.html' target=_blank>跨境贸易便利化专项行动成效明显</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341680.html' target=_blank>城商行整体发展稳中向好</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341678.html' target=_blank>推动重点地区探索科技金融新模式</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341677.html' target=_blank>推动房地产市场止跌回稳（锐财经）</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1018/c1004-40341676.html' target=_blank>渝昆高铁云南段进入桥梁箱梁架设阶段</a> <em>2024-10-18</em></li>
+<li><a href='/n1/2024/1017/c1004-40341662.html' target=_blank>人民网“万商万品 万象焕新――百日直播行动”启动</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341658.html' target=_blank>金融监管总局：商业银行对“白名单”项目要“应贷尽贷”</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341617.html' target=_blank>中国气象局：以科技创新引领和驱动气象高质量发展</a> <em>2024-10-17</em></li>
+</ul>
+       <div class="line1"></div>
+       <ul class=" list_16 mt10"><li><a href='/n1/2024/1017/c1004-40341601.html' target=_blank>市场准入制度落地显效 为新业态注入“源头活水”</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341602.html' target=_blank>2024年直销监管与执法国际研讨会在上海举办</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341600.html' target=_blank>中国检验检测学会：不断提升学术水平和创新效能</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341598.html' target=_blank>释放更多消费潜力 以旧换新为经济发展添动力</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341599.html' target=_blank>中消协：切勿迷信“种草”流量 警惕“跑偏”的“第三方测评”</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341535.html' target=_blank>新一轮强冷空气上线 5个关键点保障生产安全</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341519.html' target=_blank>业界：促进建筑防火行业发展 为“好房子”保驾护航</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341483.html' target=_blank>零跑朱江明：加强合资合作 推动海外市场的本地化发展 </a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341453.html' target=_blank>“智能网联汽车全球十大发展突破”在京发布</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341431.html' target=_blank>一图速览｜“组合拳”促进房地产市场平稳健康发展</a> <em>2024-10-17</em></li>
+</ul>
+       <div class="line1"></div>
+       <ul class=" list_16 mt10"><li><a href='/n1/2024/1017/c1004-40341419.html' target=_blank>从产品出口到生态“出海” 中国汽车加速“驶”向全球</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341393.html' target=_blank>第十三届中国创新创业大赛参赛企业超3万家</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341392.html' target=_blank>一单贯通 出口铁公联运新模式发车</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341391.html' target=_blank>助力中国体育事业发展 红旗EH7荣耀版交付仪式在京举行</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341385.html' target=_blank>增量政策持续显效 换新激发车市活力</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341366.html' target=_blank>住房城乡建设部：把保交房项目作为加强房屋质量监管的重点</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341364.html' target=_blank>自然资源部：将会同有关部门研究设立收购存量土地专项借款</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341350.html' target=_blank>住房城乡建设部：把保障性住房建设成“好房子”  把老房子改造成“好房子”</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341349.html' target=_blank>存量房贷利率调整后能省多少？央行回应</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341311.html' target=_blank>住房城乡建设部：为了适应生育二孩需要支持地方增加保障对象住房面积</a> <em>2024-10-17</em></li>
+</ul>
+       <div class="line1"></div>
+       <ul class=" list_16 mt10"><li><a href='/n1/2024/1017/c1004-40341308.html' target=_blank>住房城乡建设部：将通过货币化安置房方式新增实施100万套城中村改造、危旧房改造</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341304.html' target=_blank>住房城乡建设部：赋予城市房地产调控自主权</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341303.html' target=_blank>住房城乡建设部：组合拳推动房地产市场止跌回稳</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341301.html' target=_blank>金融监管总局：“白名单”房地产项目已审批通过贷款2.23万亿元</a> <em>2024-10-17</em></li>
+<li><a href='/n1/2024/1017/c1004-40341292.html' target=_blank>金融监管总局：将商品住房项目贷款全部纳入“白名单”</a> <em>2024-10-17</em></li>
+</ul>
+       <div class="page_n clearfix"><a href='index1.html'  >上一页</a>&nbsp;&nbsp;<a href='index1.html'  >1</a>&nbsp;<a class="common_current_page">2</a>&nbsp;<a href='index3.html'  >3</a>&nbsp;<a href='index4.html'  >4</a>&nbsp;<a href='index5.html'  >5</a>&nbsp;<a href='index6.html'  >6</a>&nbsp;<a href='index7.html'  >7</a>&nbsp;&nbsp;&nbsp;<a href='index3.html'  >下一页</a></div><!--all page--><!--PageNo=12-->
+</div>
+     
+  </div>
+  <div class="fr w310">  
+  
+  
+  
+  
+  
+  
+  <h3 class="tit_f24 mt10"><i>专题・策划</i></h3><div class="img_box img_box1 bgc_gray"><a href="http://finance.people.com.cn/GB/8215/458434/459374/index.html" target="_blank"><img src="/NMediaFile/2024/0925/MAIN1727244157536RJ8B7LQW9P.jpg" width="300" height="200" border="0" alt="2024年中国国际服务贸易交易会"/></a><a href="http://finance.people.com.cn/GB/8215/458434/459374/index.html" target="_blank">2024年中国国际服务贸易交易会</a></div>
+<div class="img_box img_box1 bgc_gray"><a href="http://finance.people.com.cn/GB/8215/458434/459103/index.html" target="_blank"><img src="/NMediaFile/2024/0703/MAIN1719971051136WLCH02OD6N.jpg" width="300" height="200" border="0" alt="2024年夏季达沃斯论坛"/></a><a href="http://finance.people.com.cn/GB/8215/458434/459103/index.html" target="_blank">2024年夏季达沃斯论坛</a></div>
+<div class="img_box img_box1 bgc_gray"><a href="http://finance.people.com.cn/GB/441919/458555/index.html" target="_blank"><img src="/NMediaFile/2024/0424/MAIN171394259859764X9VJY9JJ.jpg" width="300" height="200" border="0" alt="《对话企业家》2024全国两会特别报道"/></a><a href="http://finance.people.com.cn/GB/441919/458555/index.html" target="_blank">《对话企业家》2024全国两会特别报道</a></div>
+<div class="img_box img_box1 bgc_gray"><a href="http://gongyi.people.com.cn/GB/413802/458073/index.html" target="_blank"><img src="/NMediaFile/2023/1222/MAIN1703212849382PVRP3CFROT.jpg" width="300" height="200" border="0" alt="2023人民企业社会责任荣誉盛典"/></a><a href="http://gongyi.people.com.cn/GB/413802/458073/index.html" target="_blank">2023人民企业社会责任荣誉盛典</a></div>
+<div class="img_box img_box1 bgc_gray"><a href="http://finance.people.com.cn/GB/8215/448875/458389/index.html" target="_blank"><img src="/NMediaFile/2024/0102/MAIN1704156118835L5KRVPBRC1.png" width="300" height="200" border="0" alt="2023年人民财经论坛"/></a><a href="http://finance.people.com.cn/GB/8215/448875/458389/index.html" target="_blank">2023年人民财经论坛</a></div>
+<div class="img_box img_box1 bgc_gray"><a href="http://finance.people.com.cn/GB/8215/441842/442019/index.html" target="_blank"><img src="/NMediaFile/2022/0929/MAIN202209291335265915723140084.png" width="300" height="200" border="0" alt="乡村振兴・中国力量"/></a><a href="http://finance.people.com.cn/GB/8215/441842/442019/index.html" target="_blank">乡村振兴・中国力量</a></div>
+<div class="img_box img_box1 bgc_gray"><a href=" http://finance.people.com.cn/GB/8215/448875/457968/index.html" target="_blank"><img src="/NMediaFile/2023/0912/MAIN1694498012347QA4GGX3J3W.png" width="300" height="200" border="0" alt="2023年服贸会"/></a><a href=" http://finance.people.com.cn/GB/8215/448875/457968/index.html" target="_blank">2023年服贸会</a></div>
+
+  
+  
+  
+  
+  
+       
+    
+    
+  </div>
+</div>
+<!--底部背景色-->
+<div class="linksbg clearfix">
+  <!--分站与友情链接-->
+  <!--版权-->
+  <footer class="clearfix">
+<p><a href="http://www.people.com.cn/GB/1018/22259/index.html" target="_blank">人民日报社概况</a>
+<span class="xian">|</span>
+<a href="http://www.people.com.cn/GB/50142/420117/index.html" target="_blank">关于人民网</a>
+<span class="xian">|</span>
+<a href="http://hr.peopledaily.com.cn/" target="_blank">报社招聘</a>
+<span class="xian">|</span>
+<a href="http://job.people.com.cn/" target="_blank">招聘英才</a>
+<span class="xian">|</span>
+<a href="http://www.people.com.cn/GB/208743/403202/index.html" target="_blank">广告服务</a>
+<span class="xian">|</span>
+<a href="http://www.people.com.cn/GB/208743/403202/403212/index.html" target="_blank">合作加盟</a>
+<span class="xian">|</span>
+<a href="http://gonggao.people.com.cn/" target="_blank">供稿服务</a>
+<span class="xian">|</span>
+<a href="http://data.people.com.cn/" target="_blank">数据服务</a>
+<span class="xian">|</span>
+<a href="http://www.people.com.cn/n/2013/1227/c373005-23961344.html" target="_blank">网站声明</a>
+<span class="xian">|</span>
+<a href="http://www.people.com.cn/n1/2019/0308/c420117-30965009.html" target="_blank">网站律师</a>
+<span class="xian">|</span>
+<a href="http://sso.people.com.cn/resource/html/userInforPro.html" target="_blank">信息保护</a>
+<span class="xian">|</span>
+<a href="http://kf.people.com.cn/" target="_blank">联系我们</a></p>
+<p>人民日报违法和不良信息举报电话：010-65363263&nbsp;&nbsp;&nbsp;&nbsp;举报邮箱：<a href="mailto:jubao@people.cn" target="_blank">jubao@people.cn</a></p>
+<p>人民网服务邮箱：<a href="mailto:kf@people.cn" target="_blank">kf@people.cn</a>&nbsp;&nbsp;&nbsp;&nbsp;违法和不良信息举报电话：010-65363636&nbsp;&nbsp;&nbsp;&nbsp;举报邮箱：<a href="mailto:rmwjubao@people.cn" target="_blank">rmwjubao@people.cn</a></p>
+<p><a href="http://www.people.com.cn/img/2014xuke/2018hlwxw.html" target="_blank">互联网新闻信息服务许可证10120170001</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="http://www.people.com.cn/img/2014xuke/2018zzdxxkz.html" target="_blank">增值电信业务经营许可证B1-20060139</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="http://www.people.com.cn/img/2019peopleindex/html/gbds2019.html" target="_blank">广播电视节目制作经营许可证（广媒）字第172号</a></p>
+<p><a href="http://www.people.com.cn/img/2011zzzs/2018xxwlcb.htm" target="_blank">信息网络传播视听节目许可证0104065</a>&nbsp;|&nbsp;<a href="http://www.people.com.cn/img/2014xuke/2018wlwh.html" target="_blank">网络文化经营许可证 京网文[2023]4961-141号</a>&nbsp;|&nbsp;<a href="http://www.people.com.cn/img/2014xuke/2018wlcb.html" target="_blank">网络出版服务许可证（京）字121号</a>&nbsp;|&nbsp;<a href="http://www.people.com.cn/img/2014xuke/2018icp.html" target="_blank">京ICP证000006号</a>|&nbsp;<a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11000002000008" target="_blank">京公网安备11000002000008号</a></p>
+<p class="mt30">人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br />Copyright &copy; 1997-2024 by www.people.com.cn. all rights reserved</p>
+<p class="mt30">
+<a href="http://www.piyao.org.cn/" target="_blank"><img src="/img/2020peopleindex/img/copy_py2.png" width="175" alt=""></a>
+<a href="http://www.people.com.cn/img/2014xuke/2018icp.html" target="_blank"><img src="/img/2020peopleindex/img/copy_icon1.png" style="margin-left:15px" alt=""></a>
+<a href="https://ss.knet.cn/verifyseal.dll?sn=e12050911010020686307708&ct=df&a=1&pa=980951" target="_blank"><img src="/img/2020peopleindex/img/copy_icon2.png" style="margin-left:15px" alt=""></a>
+<a href="http://si.trustutn.org/info?sn=470170320027574551118&certType=1" target="_blank"><img src="/img/2020peopleindex/img/copy_icon3.png" style="margin-left:15px" alt=""></a>
+<a href="http://www.itrust.org.cn/home/index/itrust_certifi/wm/2710933198.html" target="_blank"><img src="/img/2020peopleindex/img/copy_icon4.png" style="margin-left:15px" alt=""></a>
+</p>
+</footer>
+</div>
+
+<!--2017统计代码频道-->
+<!--2017统计代码-->
+<script language="javascript">
+var _paq = _paq || [];
+window['_paq'] = _paq;
+_paq.push(['appkey', 'UAR-000179_957']);
+_paq.push(['cata', '70846']);
+_paq.push(['trackPV']);
+(function() {
+var pa = document.createElement('script'); pa.type = 'text/javascript'; pa.async = true;
+pa.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + 'js.people.cn/js/pa.js';
+var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(pa, s);
+})();
+</script>
+<script src="http://tools.people.com.cn/css/2010tianrun/webdig_test.js" language="javascript" type="text/javascript" async></script>
+
+<script defer async type="text/javascript" src="http://tools.people.com.cn/wza/assist.js?sid=2716&pos=left&bar=0"></script>
+</body>
+</html>
